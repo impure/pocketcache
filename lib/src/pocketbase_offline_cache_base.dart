@@ -228,6 +228,7 @@ class PbOfflineCache {
 				return AuthRefreshResult.failure;
 			}
 		} else {
+			onUnauthorizedError();
 			return AuthRefreshResult.failure;
 		}
 	}
